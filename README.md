@@ -1,3 +1,4 @@
+# Wanna play America's Army 2 online? check this project: https://aao25.com/
 # America's Army: Rise of a Soldier — PC Recomp
 
 An unofficial native PC port of the original Xbox tactical shooter **America's Army: Rise of a Soldier** (Title ID `55530043`, XDK `5849`), statically recompiled for 64-bit Windows with a native **Direct3D 12** renderer, **XAudio2** spatial audio, modern **Mouse & Keyboard FPS controls**, and **Online Multiplayer** via XLink Kai and Direct IP.
